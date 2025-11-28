@@ -1,0 +1,7 @@
+{
+  "name": "CantoScribe AI V3.0",
+  "description": "Professional Cantonese Speech-to-Text application powered by Gemini AI. Features speaker diarization, smart splitting, and Hong Kong code-mixing support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
